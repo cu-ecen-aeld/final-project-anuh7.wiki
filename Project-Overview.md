@@ -1,34 +1,49 @@
-TBD: Fill in all sections below, Writing "N/A" if a section is not applicable to your project.
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project aims to create an Automotive Monitoring System utilizing pressure sensors. The application of this project would be to obtain pressure levels of the tires of the vehicle which can be used for safety. One of the primary applications is to improve vehicle safety. Low tire pressure can cause a tire blowout, which can be dangerous and can result in an accident. So this safety feature alerts the driver when the tire pressure is low or when there is a significant difference in the tire pressures between the tires. We shall employ server-client communication as fundamental means of data transfer. To display pressure levels, a 16x2 LCD shall be utilized on the client side. On the other hand, the sensors shall be interfaced on the server side. Both server and client shall run on Raspberry Pi hardware.
 
+## Project Goals
+* Build a custom Embedded Linux Image using Yocto for server
+* Build a custom Linux image using Buildroot for client
+* Interface BME280 sensor with Raspberry Pi using I2C for pressure data
+* Implement client-server communication to transfer sensor data using socket programming
+* Configuring the Yocto build for I2C driver and Buildroot build for GPIO driver
+* Interface 16x2 LCD to display sensor value
+
+## Project Motivation
+The main motivation for this project is to learn the Yocto and Buildroot build environment and implement this on Raspberry Pi. Further, learn the I2C and GPIO driver configuration in the respective build environment
 
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+We will be using Buildroot as the target build system for the client Raspberry Pi board and Yocto for the server Raspberry Pi board.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+1. Raspberry PI 3 (1 each for Server and Client). One that is acquired from the department and the other one is of our own.
+2. BME280 Pressure Sensor
+3. 16*2 LCD Display
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+The following open source projects will be used to build the final project:
+* [Buildroot](https://buildroot.org/) on Raspberry pi to run client application.
+* [yocto](https://www.yoctoproject.org/) on Raspberry pi to interact with server application.
+* [I2C driver](https://www.kernel.org/doc/Documentation/i2c/dev-interface)
+
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Socket communication done completed in Assignment 5
+* Configuring Yocto and Buildroot build
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Interfacing pressure sensor using I2C driver
+* GPIO configuration in buildroot
+* Socket communication between 2 Raspberry Pi boards
+
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto
 
 # Source Code Organization
-TBD: Modify the content below:
-
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
+Yocto: [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
