@@ -2,6 +2,8 @@
 # Overview
 This project aims to create an Automotive Monitoring System utilizing pressure sensors. The application of this project would be to obtain pressure levels of the tires of the vehicle which can be used for safety. One of the primary applications is to improve vehicle safety. Low tire pressure can cause a tire blowout, which can be dangerous and can result in an accident. So this safety feature alerts the driver when the tire pressure is low or when there is a significant difference in the tire pressures between the tires. We shall employ server-client communication as fundamental means of data transfer. To display pressure levels, a 16x2 LCD shall be utilized on the client side. On the other hand, the sensors shall be interfaced on the server side. Both server and client shall run on Raspberry Pi hardware.
 
+![Block diagram](https://user-images.githubusercontent.com/112423192/230817299-e31c07ac-1fed-47a9-9635-be3d8a8d3a09.jpeg)
+
 ## Project Goals
 * Build a custom Embedded Linux Image using Yocto for server
 * Build a custom Linux image using Buildroot for client
@@ -42,8 +44,8 @@ The following open source projects will be used to build the final project:
 Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto
 
 # Source Code Organization
-Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
-Yocto will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
+* Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
+* Yocto will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
