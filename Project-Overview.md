@@ -43,18 +43,19 @@ Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/yocto-assignments
 
 # Source Code Organization
 Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
-Yocto: [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
+Yocto will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
 
 ApplicationX code will be hosted in in a repository at [TBD]
 
-We request X additional repositories for application Y and Z.
-
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Anuhya Kuraparthy - ([anku3943@colorado.edu](mailto:anku3943@colorado.edu))
+* Yocto environment bringup
+* Developing I2C driver for pressure sensor
+* Server socket communication
+Malola Simman Srinivasan Kannan - ([masr4788@colorado.edu](mailto:masr4788@colorado.edu))
+* Buildroot environment bring-up
+* GPIO bring-up for LCD interface
+* Client side Socket Communication
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Project Schedule is found here : [Click Here](https://github.com/users/anuh7/projects/1/views/1?groupedBy%5BcolumnId%5D=39074036)
