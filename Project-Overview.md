@@ -52,6 +52,8 @@ Anuhya Kuraparthy - ([anku3943@colorado.edu](mailto:anku3943@colorado.edu))
 * Yocto environment bringup
 * Developing I2C driver for pressure sensor
 * Server socket communication
+
+***
 Malola Simman Srinivasan Kannan - ([masr4788@colorado.edu](mailto:masr4788@colorado.edu))
 * Buildroot environment bring-up
 * GPIO bring-up for LCD interface
