@@ -5,18 +5,18 @@ This project aims to create an Automotive Monitoring System utilizing pressure s
 ![Block diagram](https://user-images.githubusercontent.com/112423192/230817299-e31c07ac-1fed-47a9-9635-be3d8a8d3a09.jpeg)
 
 ## Project Goals
-* Build a custom Embedded Linux Image using Yocto for server
+* Build a custom Embedded Linux Image using Buildroot for server
 * Build a custom Linux image using Buildroot for client
 * Interface BME280 sensor with Raspberry Pi using I2C for pressure data
 * Implement client-server communication to transfer sensor data using socket programming
-* Configuring the Yocto build for I2C driver and Buildroot build for GPIO driver
+* Configuring the Buildroot build for I2C driver and Buildroot build for GPIO driver
 * Interface 16x2 LCD to display sensor value
 
 ## Project Motivation
-The main motivation for this project is to learn the Yocto and Buildroot build environment and implement this on Raspberry Pi. Further, learn the I2C and GPIO driver configuration in the respective build environment
+The main motivation for this project is to learn the Buildroot build environment and implement this on Raspberry Pi. Further, learn the I2C and GPIO driver configuration in the respective build environment
 
 # Target Build System
-We will be using Buildroot as the target build system for the client Raspberry Pi board and Yocto for the server Raspberry Pi board.
+We will be using Buildroot as the target build system for both the client Raspberry Pi board and for the server Raspberry Pi board.
 
 # Hardware Platform
 1. Raspberry PI 3 (1 each for Server and Client). One that is acquired from the department and the other one is of our own.
@@ -25,14 +25,13 @@ We will be using Buildroot as the target build system for the client Raspberry P
 
 # Open Source Projects Used
 The following open source projects will be used to build the final project:
-* [Buildroot](https://buildroot.org/) on Raspberry pi to run client application.
-* [yocto](https://www.yoctoproject.org/) on Raspberry pi to interact with server application.
+* [Buildroot](https://buildroot.org/) on Raspberry pi.
 * [I2C driver](https://www.kernel.org/doc/Documentation/i2c/dev-interface)
 
 
 # Previously Discussed Content
 * Socket communication done completed in Assignment 5
-* Configuring Yocto and Buildroot build
+* Buildroot build
 
 # New Content
 * Interfacing pressure sensor using I2C driver
@@ -41,17 +40,17 @@ The following open source projects will be used to build the final project:
 
 
 # Shared Material
-Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Enabling-I2C-on-Raspberry-Pi-Yocto
+Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Hints
 
 # Source Code Organization
-* Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
-* Yocto will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
+* client Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
+* Server Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
 
-ApplicationX code will be hosted in in a repository at [TBD]
+Application code will be hosted in in a repository at [TBD]
 
 # Group Overview
 Anuhya Kuraparthy - ([anku3943@colorado.edu](mailto:anku3943@colorado.edu))
-* Yocto environment bringup
+* Buildroot environment bringup
 * Developing I2C driver for pressure sensor
 * Server socket communication
 
