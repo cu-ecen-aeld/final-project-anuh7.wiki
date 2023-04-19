@@ -46,7 +46,7 @@ Raspberry Pi Hardware Support: https://github.com/cu-ecen-aeld/buildroot-assignm
 * client Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-malolasimman)
 * Server Buildroot will be posted [here](https://github.com/cu-ecen-aeld/final-project-anuh7)
 
-Application code will be hosted in in a repository at [TBD]
+Application code will be hosted in in a repository at [here](https://github.com/malolasimman/final-project-application-code-malolasimman)
 
 # Group Overview
 Anuhya Kuraparthy - ([anku3943@colorado.edu](mailto:anku3943@colorado.edu))
