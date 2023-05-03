@@ -16,6 +16,7 @@ The video demonstrates:
 
 ## Challenges
 
+The challenges faced while implementing this project were:
 
 
 ## Lessons Learned
@@ -24,4 +25,4 @@ The most important topics I learned from this project were:
 * Server socket application development for parsing packets
 * Adding I2C support to the image
 * Developing code to interface sensors via I2C
-* Learnt about working in an Agile environment
+* Learnt about working in an Agile environment and using Scrum methodology
