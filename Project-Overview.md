@@ -62,3 +62,7 @@ Malola Simman Srinivasan Kannan - ([masr4788@colorado.edu](mailto:masr4788@color
 
 # Schedule Page
 Project Schedule is found here : [Click Here](https://github.com/users/anuh7/projects/1/views/1?groupedBy%5BcolumnId%5D=39074036)
+
+## Student Outline and Demo video:
+Anuhya: [Project Outline](https://github.com/anuh7/final-project-assignment-anuh/wiki/Anuhya-Kuraparthy-Final-Project-Video)
+Malola Simman Srinivasan Kannan: [Project Outline](https://github.com/anuh7/final-project-assignment-anuh/wiki/Malola-Simman-Srinivasan-Kannan-Final-Project-Video)
